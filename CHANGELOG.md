@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 ### Fixed
-- Disable GameDVR causing ms-gamebar on controller connection
+- Disable GameDVR causing ms-gamebar popup on controller connection
 
 ## [1.1.0] - 2026-06-03
 This update focuses on Windows 11 compatibility.
